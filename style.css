@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    /* Menggunakan gambar yang baru Anda upload */
+    background: url('Bg.jpg') no-repeat center center fixed; 
+    background-size: cover;
+}
+
+canvas {
+    display: block !important;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+/* Desain untuk Layar Pembuka */
+#startOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8); /* Latar hitam semi-transparan */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999; /* Pastikan selalu di paling atas */
+}
+
+#startButton {
+    padding: 15px 30px;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    background: #FF004D;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 0 15px #FF004D;
+    transition: transform 0.2s;
+}
+
+#startButton:hover {
+    transform: scale(1.1);
+}
